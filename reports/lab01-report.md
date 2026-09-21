@@ -783,9 +783,13 @@ ORDER BY units_in_stock DESC;
 Скріншоти
 
 ![ScreenShot](../screenshots/lab01/image28_1.png)
+
 ![ScreenShot](../screenshots/lab01/image28_2.png)
+
 ![ScreenShot](../screenshots/lab01/image28_3.png)
+
 ![ScreenShot](../screenshots/lab01/image28_4.png)
+
 ![ScreenShot](../screenshots/lab01/image28_5.png)
 
 ---
